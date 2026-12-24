@@ -216,10 +216,12 @@ private theorem sum_eq (μ : Measure (M n)) (F : M n → M n) (m : ℕ) :
       h ((cell_unique.mp hk).symm.trans (cell_unique.mp hl))
   · exact fun k _ => measurable_cell m k
 
+public section
+
 /-- The finite box sums converge to the mass of stable outputs for any finite
 input law and differentiable matrix map. This includes laws supported on
 lower-dimensional sets, without a zero-boundary-mass hypothesis. -/
-public theorem boxSum_tendsto (μ : Measure (Matrix (Fin n) (Fin n) ℝ)) [IsFiniteMeasure μ]
+theorem boxSum_tendsto (μ : Measure (Matrix (Fin n) (Fin n) ℝ)) [IsFiniteMeasure μ]
     {F : Matrix (Fin n) (Fin n) ℝ → Matrix (Fin n) (Fin n) ℝ} (hf : Differentiable ℝ F) :
     Tendsto (boxSum μ F) atTop (𝓝 (μ.map F {X | X.IsHurwitz})) := by
   classical
@@ -259,7 +261,7 @@ private theorem weight (m : ℕ) (k : K n) :
 
 /-- For independent standard normal entries the weights are products of interval probabilities, and
 the sums still converge. -/
-public theorem gaussianSum_tendsto {F : Matrix (Fin n) (Fin n) ℝ → Matrix (Fin n) (Fin n) ℝ}
+theorem gaussianSum_tendsto {F : Matrix (Fin n) (Fin n) ℝ → Matrix (Fin n) (Fin n) ℝ}
     (hf : Differentiable ℝ F) :
     Tendsto (gaussianSum F) atTop (𝓝 ((ginibreReal (Fin n)).map F {X | X.IsHurwitz})) := by
   have h : gaussianSum F = boxSum (ginibreReal (Fin n)) F := by
@@ -268,5 +270,6 @@ public theorem gaussianSum_tendsto {F : Matrix (Fin n) (Fin n) ℝ → Matrix (F
   rw [h]
   exact boxSum_tendsto _ hf
 
+end
 end
 end GridSums

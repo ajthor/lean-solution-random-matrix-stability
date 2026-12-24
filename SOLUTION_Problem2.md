@@ -1,15 +1,22 @@
 ---
-title: Finite sums for the stability of Gaussian matrices
+title: The stability probability for Gaussian matrices
 authors: lean-controls contributors
 ai-use: Written with an AI assistant
 steps:
   - GridSums.gaussianSum_tendsto
-  - solution_GaussianLimit
+  - solution_Problem2
 ---
 
-The answer is yes, in every dimension.
+For Problem 2 on p. 74, the stability probability of $G_n$ equals the limit of the Gaussian sums below with $F(X)=X$.
 
-## Idea of the proof
+## Formula
+
+Put $b=m+1$ and $D=b^{n+1}$. For each integer matrix $k$ with $|k_{ij}|\leq b^{n+2}$,
+take the box with intervals $[k_{ij}/D,(k_{ij}+1)/D)$. Keep it if
+$F(k/D)+I/b$ is stable. For each retained box multiply the standard normal probabilities
+of its entry intervals. Sum these products.
+
+## Why the limit works
 
 At level $m$ the boxes have side $(m+1)^{-(n+1)}$. Every matrix eventually lies in the grid. If its
 image under the map is stable, so is the image of the nearby corner once the boxes are small, since

@@ -1,10 +1,17 @@
-# The probability that a random matrix is stable
+# On the stability of random matrices
 
-Lean proofs of all four parts of problem ctrl:2612.00004v1 in the control problems registry.
+Problem 2.2 by Giuseppe Calafiore and Fabrizio Dabbene, pp. 71–75.
+The registry supplies `Problem.lean` for ctrl:2612.00004v2.
 
-- `SOLUTION_*.md` explain the proofs.
-- [Solution.lean](Solution.lean) holds the final theorems.
-- [Solution/Grid.lean](Solution/Grid.lean) proves that the finite sums converge.
+| Book | Lean theorem | Proposed answer |
+|---|---|---|
+| 1, p. 74 | `solution_Problem1` | [One limit for GOE and the uniform symmetric Frobenius ball](SOLUTION_Problem1.md) |
+| 2, p. 74 | `solution_Problem2` | [Independent standard Gaussian entries](SOLUTION_Problem2.md) |
+| 3, p. 75 | `solution_Problem3` | [A stable shift and any ensemble from section 2](SOLUTION_Problem3.md) |
 
-`Solution/Controls/` holds copies of files from lean-controls. Only their import lines differ.
-`Problem.lean` comes from the registry and is not kept here. No license has been chosen.
+[Solution.lean](Solution.lean) applies [the convergence proof](Solution/Grid.lean).
+The book asks for probabilities. These answers are exact limits without a stopping
+rule. Problem 3 takes the law’s joint box probabilities as inputs.
+
+`Solution/Controls/` holds copies of files from lean-controls with adjusted imports.
+No license has been chosen.
