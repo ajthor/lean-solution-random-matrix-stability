@@ -1,7 +1,7 @@
 # On the stability of random matrices
 
 Problem 2.2 by Giuseppe Calafiore and Fabrizio Dabbene, pp. 71–75.
-The registry supplies `Problem.lean` for ctrl:2612.00004v2.
+The registry supplies `Problem.lean` for ctrl:2612.00004v3.
 
 | Book | Lean theorem | Proposed answer |
 |---|---|---|
