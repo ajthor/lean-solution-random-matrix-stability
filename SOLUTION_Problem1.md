@@ -1,6 +1,7 @@
 ---
 title: One stability probability for both symmetric ensembles
 authors: lean-controls contributors
+license: Apache-2.0
 ai-use: Written with an AI assistant
 steps:
   - GridSums.gaussianSum_tendsto

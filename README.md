@@ -49,4 +49,4 @@ The result is written to `out/<part>/result.json`.
 
 ## License
 
-No license has been chosen yet.
+[Apache License 2.0](LICENSE)

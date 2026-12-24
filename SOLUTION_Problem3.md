@@ -1,6 +1,7 @@
 ---
 title: The stability probability for a stable matrix plus a random matrix
 authors: lean-controls contributors
+license: Apache-2.0
 ai-use: Written with an AI assistant
 steps:
   - GridSums.boxSum_tendsto
