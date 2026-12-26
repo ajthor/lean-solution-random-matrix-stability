@@ -3,9 +3,6 @@ title: The stability probability for a stable matrix plus a random matrix
 authors: lean-controls contributors
 license: Apache-2.0
 ai-use: Written with an AI assistant
-steps:
-  - GridSums.boxSum_tendsto
-  - solution_Problem3
 ---
 
 For Problem 3 on p. 75, fix a stable matrix $A$ and take $X$ from any ensemble in section 2. The probability that $A+X$ is stable equals the limit of the sums below with $F(X)=A+X$.

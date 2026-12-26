@@ -3,9 +3,6 @@ title: One stability probability for both symmetric ensembles
 authors: lean-controls contributors
 license: Apache-2.0
 ai-use: Written with an AI assistant
-steps:
-  - GridSums.gaussianSum_tendsto
-  - solution_Problem1
 ---
 
 For Problem 1 on p. 74, the stability probabilities of $\mathrm{GOE}_n$ and $\mathrm{US}_n^F$ both equal the limit of the Gaussian sums below, with $F(X)=(X+X^T)/2$.

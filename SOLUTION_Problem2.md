@@ -3,9 +3,6 @@ title: The stability probability for Gaussian matrices
 authors: lean-controls contributors
 license: Apache-2.0
 ai-use: Written with an AI assistant
-steps:
-  - GridSums.gaussianSum_tendsto
-  - solution_Problem2
 ---
 
 For Problem 2 on p. 74, the stability probability of $G_n$ equals the limit of the Gaussian sums below with $F(X)=X$.

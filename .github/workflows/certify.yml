@@ -4,21 +4,21 @@ on: workflow_dispatch
 
 jobs:
   Problem1:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@e0918cddbd0a8d3867a8bf178859f704bbd3e1b9
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@902e39529a898ef2d964e52526b67fbef339b659
     permissions:
       contents: read
       id-token: write
     with:
       problem: 2612.00004v3/Problem1
   Problem2:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@e0918cddbd0a8d3867a8bf178859f704bbd3e1b9
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@902e39529a898ef2d964e52526b67fbef339b659
     permissions:
       contents: read
       id-token: write
     with:
       problem: 2612.00004v3/Problem2
   Problem3:
-    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@e0918cddbd0a8d3867a8bf178859f704bbd3e1b9
+    uses: ajthor/lean-controls-checker/.github/workflows/certify.yml@902e39529a898ef2d964e52526b67fbef339b659
     permissions:
       contents: read
       id-token: write
